@@ -1,0 +1,456 @@
+fileFormatVersion: 2
+guid: 47e7b0584ff0ece4ab2c894855d176e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8192473469823827470
+    second: vfx_fire_0
+  - first:
+      213: 8284898371930401061
+    second: vfx_fire_1
+  - first:
+      213: -1837209040008147775
+    second: vfx_fire_2
+  - first:
+      213: -7796673834076296323
+    second: vfx_fire_3
+  - first:
+      213: 1732096041153241833
+    second: vfx_fire_4
+  - first:
+      213: 1265260509919693386
+    second: vfx_fire_5
+  - first:
+      213: 6968311418502916972
+    second: vfx_fire_6
+  - first:
+      213: 6145603541119052502
+    second: vfx_fire_7
+  - first:
+      213: 5134867205055564523
+    second: vfx_fire_8
+  - first:
+      213: 8072674912184097101
+    second: vfx_fire_9
+  - first:
+      213: -8304436566108583410
+    second: vfx_fire_10
+  - first:
+      213: 5358573978700877928
+    second: vfx_fire_11
+  - first:
+      213: -1215423875608108008
+    second: vfx_fire_12
+  - first:
+      213: -3110788313636343365
+    second: vfx_fire_13
+  - first:
+      213: -2835031901865807183
+    second: vfx_fire_14
+  - first:
+      213: 349487671617801985
+    second: vfx_fire_15
+  - first:
+      213: 8887103725598986724
+    second: vfx_fire_16
+  - first:
+      213: 7558807337291443783
+    second: vfx_fire_17
+  - first:
+      213: 8853223465459009053
+    second: vfx_fire_18
+  - first:
+      213: -3720894769901791469
+    second: vfx_fire_19
+  - first:
+      213: 6242666901950063511
+    second: vfx_fire_20
+  - first:
+      213: 28258730237016263
+    second: vfx_fire_21
+  - first:
+      213: 5263099540382249844
+    second: vfx_fire_22
+  - first:
+      213: -8363404431342489533
+    second: vfx_fire_23
+  - first:
+      213: -5290984549613344300
+    second: vfx_fire_24
+  - first:
+      213: -100132155637568053
+    second: vfx_fire_25
+  - first:
+      213: -7770134401356975613
+    second: vfx_fire_26
+  - first:
+      213: -8829697297572883575
+    second: vfx_fire_27
+  - first:
+      213: -1272016168136064661
+    second: vfx_fire_28
+  - first:
+      213: 7432600236984722164
+    second: vfx_fire_29
+  - first:
+      213: 1264491253088058952
+    second: vfx_fire_30
+  - first:
+      213: -7961663696282612854
+    second: vfx_fire_31
+  - first:
+      213: -3095511971135004479
+    second: vfx_fire_32
+  - first:
+      213: 3762018027912312243
+    second: vfx_fire_33
+  - first:
+      213: 6211575343310262576
+    second: vfx_fire_34
+  - first:
+      213: 7232061771947496193
+    second: vfx_fire_35
+  - first:
+      213: 6687285889421673903
+    second: vfx_fire_36
+  - first:
+      213: -7415373402345222715
+    second: vfx_fire_37
+  - first:
+      213: 807275134151693327
+    second: vfx_fire_38
+  - first:
+      213: -7259142800023499289
+    second: vfx_fire_39
+  - first:
+      213: 2957772414656012997
+    second: vfx_fire_40
+  - first:
+      213: -3100134958304510114
+    second: vfx_fire_41
+  - first:
+      213: 7442342288535703419
+    second: vfx_fire_42
+  - first:
+      213: 3371476237001282946
+    second: vfx_fire_43
+  - first:
+      213: -1807310474390927005
+    second: vfx_fire_44
+  - first:
+      213: 954276789579451665
+    second: vfx_fire_45
+  - first:
+      213: -7930750757361599899
+    second: vfx_fire_46
+  - first:
+      213: -3255615492060133975
+    second: vfx_fire_47
+  - first:
+      213: -5250905357143265373
+    second: vfx_fire_48
+  - first:
+      213: -6915411910459010303
+    second: vfx_fire_49
+  - first:
+      213: 6047135725534220075
+    second: vfx_fire_50
+  - first:
+      213: 4456514248687954555
+    second: vfx_fire_51
+  - first:
+      213: 2741402789556407153
+    second: vfx_fire_52
+  - first:
+      213: 1263778677233735836
+    second: vfx_fire_53
+  - first:
+      213: 3784355583081361228
+    second: vfx_fire_54
+  - first:
+      213: 3754408726876266361
+    second: vfx_fire_55
+  - first:
+      213: -5653433039640362202
+    second: vfx_fire_56
+  - first:
+      213: 7555155707456564890
+    second: vfx_fire_57
+  - first:
+      213: 6147309263099648789
+    second: vfx_fire_58
+  - first:
+      213: -6151637633911492656
+    second: vfx_fire_59
+  - first:
+      213: -6674214934281570366
+    second: vfx_fire_60
+  - first:
+      213: -2702127072050788185
+    second: vfx_fire_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vfx_fire_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e39a8173381b170800000000000000
+      internalID: 8192473469823827470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529af1b8c2fd9f270800000000000000
+      internalID: 8284898371930401061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc8d20bc1ce086e0800000000000000
+      internalID: -1837209040008147775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_fire_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bac4ad476acc390800000000000000
+      internalID: -7796673834076296323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vfx_fire_0: 8192473469823827470
+      vfx_fire_1: 8284898371930401061
+      vfx_fire_10: -8304436566108583410
+      vfx_fire_11: 5358573978700877928
+      vfx_fire_12: -1215423875608108008
+      vfx_fire_13: -3110788313636343365
+      vfx_fire_14: -2835031901865807183
+      vfx_fire_15: 349487671617801985
+      vfx_fire_16: 8887103725598986724
+      vfx_fire_17: 7558807337291443783
+      vfx_fire_18: 8853223465459009053
+      vfx_fire_19: -3720894769901791469
+      vfx_fire_2: -1837209040008147775
+      vfx_fire_20: 6242666901950063511
+      vfx_fire_21: 28258730237016263
+      vfx_fire_22: 5263099540382249844
+      vfx_fire_23: -8363404431342489533
+      vfx_fire_24: -5290984549613344300
+      vfx_fire_25: -100132155637568053
+      vfx_fire_26: -7770134401356975613
+      vfx_fire_27: -8829697297572883575
+      vfx_fire_28: -1272016168136064661
+      vfx_fire_29: 7432600236984722164
+      vfx_fire_3: -7796673834076296323
+      vfx_fire_30: 1264491253088058952
+      vfx_fire_31: -7961663696282612854
+      vfx_fire_32: -3095511971135004479
+      vfx_fire_33: 3762018027912312243
+      vfx_fire_34: 6211575343310262576
+      vfx_fire_35: 7232061771947496193
+      vfx_fire_36: 6687285889421673903
+      vfx_fire_37: -7415373402345222715
+      vfx_fire_38: 807275134151693327
+      vfx_fire_39: -7259142800023499289
+      vfx_fire_4: 1732096041153241833
+      vfx_fire_40: 2957772414656012997
+      vfx_fire_41: -3100134958304510114
+      vfx_fire_42: 7442342288535703419
+      vfx_fire_43: 3371476237001282946
+      vfx_fire_44: -1807310474390927005
+      vfx_fire_45: 954276789579451665
+      vfx_fire_46: -7930750757361599899
+      vfx_fire_47: -3255615492060133975
+      vfx_fire_48: -5250905357143265373
+      vfx_fire_49: -6915411910459010303
+      vfx_fire_5: 1265260509919693386
+      vfx_fire_50: 6047135725534220075
+      vfx_fire_51: 4456514248687954555
+      vfx_fire_52: 2741402789556407153
+      vfx_fire_53: 1263778677233735836
+      vfx_fire_54: 3784355583081361228
+      vfx_fire_55: 3754408726876266361
+      vfx_fire_56: -5653433039640362202
+      vfx_fire_57: 7555155707456564890
+      vfx_fire_58: 6147309263099648789
+      vfx_fire_59: -6151637633911492656
+      vfx_fire_6: 6968311418502916972
+      vfx_fire_60: -6674214934281570366
+      vfx_fire_61: -2702127072050788185
+      vfx_fire_7: 6145603541119052502
+      vfx_fire_8: 5134867205055564523
+      vfx_fire_9: 8072674912184097101
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
